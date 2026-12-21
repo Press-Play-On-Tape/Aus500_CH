@@ -1,0 +1,15 @@
+{
+  "id": "aus500",
+  "title": "AUS 500",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "Australian 500, the trick-taking card game for four in two teams. Bid tricks and trumps, take the kitty and play the hand out with the computer opposite as your partner. First team to 500 wins.",
+  "genre": "Card",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {"control": "LEFT / RIGHT", "action": "Choose a card; in the bidding, move between the number, the suit and Bid. On the title: Player Assist on or off"},
+    {"control": "UP / DOWN", "action": "Bidding: change the number or suit, or choose Bid, Pass or Misere. Kitty: pick up / put back a card"},
+    {"control": "A", "action": "Deal, play the card, make the bid, discard the kitty, continue"},
+    {"control": "START", "action": "Hold 3 s: back to the game menu"}
+  ]
+}
